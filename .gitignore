@@ -9,10 +9,6 @@ build/
 out/
 *.log
 
-# Tailwind output (if you’re generating output.css via CLI)
-src/output.css
-src/output.css.map
-
 # Environment files
 .env
 .env.local
@@ -33,6 +29,6 @@ Thumbs.db
 .LSOverride
 
 # npm/yarn lock files (optional, depending on preference)
-# package-lock.json
-# yarn.lock
-# pnpm-lock.yaml
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
